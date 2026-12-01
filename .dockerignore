@@ -1,0 +1,11 @@
+
+# Version control & local environment secrets 
+.git
+.gitignore
+.env
+
+# Non-runtime documentation, operational scripts & backup archives
+docs/
+scripts/
+backups/
+README.md
